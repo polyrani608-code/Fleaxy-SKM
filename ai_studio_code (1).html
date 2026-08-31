@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <title>VideoBoost BD | Professional Video Editing Agency</title>
+  <meta name="description" content="Professional YouTube Video Editing, Shorts/Reels, Cinematic Editing, Color Grading and Thumbnail Design by VideoBoost BD." />
+
+  <!-- Google Fonts: Hind Siliguri (Bengali) + Montserrat (English) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons for high performance -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Ambient Glow Effects -->
+  <div class="ambient-glow glow-blue"></div>
+  <div class="ambient-glow glow-red"></div>
+  <div class="ambient-glow glow-gold"></div>
+
+  <!-- 1. NAVBAR -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon"><i class="fa-solid fa-play"></i></span>
+        <span class="logo-text">VideoBoost <span class="accent-text">BD</span></span>
+      </a>
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+          <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+          <li class="nav-item"><a href="#pricing" class="nav-link">Pricing</a></li>
+          <li class="nav-item"><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <li class="nav-item"><a href="#how-it-works" class="nav-link">How It Works</a></li>
+          <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-mobile-cta">
+          <a href="https://wa.me/8801723535637" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+            <i class="fa-brands fa-whatsapp"></i> Chat Now
+          </a>
+        </div>
+      </div>
+
+      <div class="nav-actions">
+        <a href="https://wa.me/8801723535637" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-nav">
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp
+        </a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation">
+          <i class="fa-solid fa-bars-staggered"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 2. HERO SECTION -->
+    <section class="hero section" id="home">
+      <div class="hero-container container grid">
+        <div class="hero-content">
+          <span class="badge-tag"><i class="fa-solid fa-bolt"></i> Edit • Create • Boost</span>
+          <h1 class="hero-title">আপনার ভিডিও, <span class="gradient-text">আমাদের এডিটিং</span></h1>
+          <p class="hero-description">Professional Video Editing — সাশ্রয়ী মূল্যে Premium Quality। কনটেন্ট ক্রিয়েটর ও বিজনেসের জন্য নির্ভরযোগ্য এডিটিং সলিউশন।</p>
+          <div class="hero-buttons">
+            <a href="#contact" class="btn btn-primary">
+              <i class="fa-solid fa-paper-plane"></i> Order Now
+            </a>
+            <a href="#portfolio" class="btn btn-outline">
+              <i class="fa-solid fa-photo-film"></i> View Portfolio
+            </a>
+          </div>
+          <div class="hero-stats grid">
+            <div class="stat-item">
+              <h4>100%</h4>
+              <p>Client Focused</p>
+            </div>
+            <div class="stat-item">
+              <h4>HD / 4K</h4>
+              <p>High Export Quality</p>
+            </div>
+            <div class="stat-item">
+              <h4>Fast</h4>
+              <p>On-Time Delivery</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="studio-card glass-panel">
+            <div class="studio-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="studio-title">Timeline Editor Preview</span>
+            </div>
+            <div class="video-preview-box">
+              <div class="video-placeholder">
+                <i class="fa-solid fa-film preview-icon"></i>
+                <div class="play-btn-pulse" id="hero-play-trigger">
+                  <i class="fa-solid fa-play"></i>
+                </div>
+                <p>Cinema Ready Timeline</p>
+              </div>
+              <div class="timeline-tracks">
+                <div class="track v1"><span class="track-tag">V1</span> Color Graded Track</div>
+                <div class="track v2"><span class="track-tag">V2</span> Motion Graphics & VFX</div>
+                <div class="track a1"><span class="track-tag">A1</span> Sound Design & SFX</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SERVICES SECTION -->
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-subtitle">What We Offer</span>
+          <h2 class="section-title">আমাদের সার্ভিস সমূহ</h2>
+          <p class="section-desc">আপনার কনটেন্টকে প্রফেশনাল ও আকর্ষণীয় করে তোলার জন্য প্রয়োজনীয় সকল এডিটিং সুবিধা।</p>
+        </div>
+
+        <div class="services-grid grid">
+          <!-- Service 1 -->
+          <div class="service-card glass-panel">
+            <div class="service-icon"><i class="fa-brands fa-youtube"></i></div>
+            <h3>YouTube Video Editing</h3>
+            <p>Vlogs, Tutorials, Talking-head কিংবা Gaming ভিডিওর জন্য পরিষ্কার কাট এবং রিটেনশন বুস্টিং এডিটিং।</p>
+            <a href="#contact" class="service-btn" data-service="YouTube Video Editing">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="service-card glass-panel">
+            <div class="service-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+            <h3>Shorts / Reels Editing</h3>
+            <p>TikTok, Instagram Reels ও Shorts এর জন্য ফাস্ট পেসড, হুক-বেসড ভাইরাল স্টাইল এডিটিং।</p>
+            <a href="#contact" class="service-btn" data-service="Shorts / Reels Editing">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="service-card glass-panel">
+            <div class="service-icon"><i class="fa-solid fa-clapperboard"></i></div>
+            <h3>Cinematic Editing</h3>
+            <p>সিনেমাটিক ট্রানজিশন, স্মুথ স্পিড র‍্যাম্পিং এবং স্টোরিটেলিং সমৃদ্ধ উচ্চমানের এডিটিং।</p>
+            <a href="#contact" class="service-btn" data-service="Cinematic Editing">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="service-card glass-panel">
+            <div class="service-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+            <h3>Trending Effects</h3>
+            <p>জনপ্রিয় গ্লিচ, পেপার টিয়ার, জুম এফেক্টস এবং ট্রেন্ডিং ভিজ্যুয়াল মোশন এলিমেন্টস।</p>
+            <a href="#contact" class="service-btn" data-service="Trending Effects">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <!-- Service 5 -->
+          <div class="service-card glass-panel">
+            <div class="service-icon"><i class="fa-solid fa-music"></i></div>
+            <h3>Beat Sync & Transitions</h3>
+            <p>মিউজিক বিটের সাথে নিখুঁত কাটিং এবং ডাইনামিক ট্রানজিশন যা ভিউয়ারদের ধরে রাখে।</p>
+            <a href="#contact" class="service-btn" data-service="Beat Sync & Transitions">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <!-- Service 6 -->
+          <div class="service-card glass-panel">
+            <div class="service-icon"><i class="fa-solid fa-palette"></i></div>
+            <h3>Color Correction & Grading</h3>
+            <p>লগ ও ফ্ল্যাট ফুটেজ কারেকশন এবং সিনেমাটিক লুক অ্যান্ড ফিল প্রদানের জন্য প্রিমিয়াম গ্রেডিং।</p>
+            <a href="#contact" class="service-btn" data-service="Color Correction & Grading">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <!-- Service 7 -->
+          <div class="service-card glass-panel">
+            <div class="service-icon"><i class="fa-solid fa-closed-captioning"></i></div>
+            <h3>Caption & Subtitle</h3>
+            <p>ইন্টারেক্টিভ অ্যানিমেটেড সাবটাইটেল এবং ক্যাপশন (Alex Hormozi Style বা মিনিমাল)।</p>
+            <a href="#contact" class="service-btn" data-service="Caption & Subtitle">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <!-- Service 8 -->
+          <div class="service-card glass-panel">
+            <div class="service-icon"><i class="fa-solid fa-headphones-simple"></i></div>
+            <h3>Sound Effects & BG Music</h3>
+            <p>রয়্যালটি-ফ্রি ব্যাকগ্রাউন্ড মিউজিক এবং নিখুঁত সাউন্ড এফেক্টস (SFX) মিক্সিং।</p>
+            <a href="#contact" class="service-btn" data-service="Sound Effects & Background Music">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <!-- Service 9 -->
+          <div class="service-card glass-panel">
+            <div class="service-icon"><i class="fa-solid fa-image"></i></div>
+            <h3>Professional Thumbnail Design</h3>
+            <p>উচ্চ CTR পাওয়ার উপযোগী আকর্ষণীয় এবং হাই-কনভার্সন থাম্বনেইল ডিজাইন।</p>
+            <a href="#contact" class="service-btn" data-service="Professional Thumbnail Design">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PRICING SECTION -->
+    <section class="pricing section" id="pricing">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-subtitle">Flexible Packages</span>
+          <h2 class="section-title">প্যাকেজ সমূহ</h2>
+          <p class="section-desc">আপনার ভিডিওর ধরন এবং চাহিদা অনুযায়ী প্যাকেজ বেছে নিন। প্রতিটি প্রোজেক্টের মূল্য কাজের পরিধি অনুযায়ী নির্ধারিত হয়।</p>
+        </div>
+
+        <div class="pricing-grid grid">
+          <!-- Starter Package -->
+          <div class="pricing-card glass-panel">
+            <div class="pricing-header">
+              <h3>STARTER</h3>
+              <p class="package-desc">নতুন ক্রিয়েটর ও বেসিক ভিডিওর জন্য উপযুক্ত</p>
+              <div class="price-box">
+                <span class="price-val">Contact for Price</span>
+              </div>
+            </div>
+            <ul class="pricing-features">
+              <li><i class="fa-solid fa-check"></i> Basic Video Editing</li>
+              <li><i class="fa-solid fa-check"></i> Clean Cuts & Jump Cut Removal</li>
+              <li><i class="fa-solid fa-check"></i> Royalty-Free Background Music</li>
+              <li><i class="fa-solid fa-check"></i> Basic Text & Lower Thirds</li>
+              <li><i class="fa-solid fa-check"></i> 1080p HD Export</li>
+              <li><i class="fa-solid fa-check"></i> Affordable Price</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline pricing-btn" data-package="STARTER Package">Order Now</a>
+          </div>
+
+          <!-- Pro Package -->
+          <div class="pricing-card glass-panel featured">
+            <div class="badge-ribbon">Best Value</div>
+            <div class="pricing-header">
+              <h3>PRO</h3>
+              <p class="package-desc">রেগুলার ইউটিউবার এবং কনটেন্ট ক্রিয়েটরদের জন্য</p>
+              <div class="price-box">
+                <span class="price-val">Contact for Price</span>
+              </div>
+            </div>
+            <ul class="pricing-features">
+              <li><i class="fa-solid fa-check"></i> Advanced Video Editing</li>
+              <li><i class="fa-solid fa-check"></i> Dynamic Cinematic Effects</li>
+              <li><i class="fa-solid fa-check"></i> Color Correction & Grading</li>
+              <li><i class="fa-solid fa-check"></i> Engaging Sound Effects (SFX)</li>
+              <li><i class="fa-solid fa-check"></i> Animated Captions / Subtitles</li>
+              <li><i class="fa-solid fa-check"></i> Fast Turnaround</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary pricing-btn" data-package="PRO Package">Order Now</a>
+          </div>
+
+          <!-- Premium Package -->
+          <div class="pricing-card glass-panel">
+            <div class="pricing-header">
+              <h3>PREMIUM</h3>
+              <p class="package-desc">টপ-টিয়ার কোয়ালিটি ও ব্র্যান্ড প্রোমোশনের জন্য</p>
+              <div class="price-box">
+                <span class="price-val">Contact for Price</span>
+              </div>
+            </div>
+            <ul class="pricing-features">
+              <li><i class="fa-solid fa-check"></i> Professional Cinematic Editing</li>
+              <li><i class="fa-solid fa-check"></i> Advanced Visual Effects & Motion Graphics</li>
+              <li><i class="fa-solid fa-check"></i> Premium Studio Color Grading</li>
+              <li><i class="fa-solid fa-check"></i> Full Sound Design & Audio Leveling</li>
+              <li><i class="fa-solid fa-check"></i> High CTR Custom Thumbnail</li>
+              <li><i class="fa-solid fa-check"></i> Priority Delivery & Support</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline pricing-btn" data-package="PREMIUM Package">Order Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PORTFOLIO SECTION -->
+    <section class="portfolio section" id="portfolio">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-subtitle">Recent Works</span>
+          <h2 class="section-title">স্যাম্পল পোর্টফোলিও</h2>
+          <p class="section-desc">আমাদের পূর্ববর্তী এডিটিং স্টাইল ও কোয়ালিটির কিছু স্যাম্পল দেখে নিন।</p>
+        </div>
+
+        <div class="portfolio-grid grid">
+          <!-- Portfolio 1 -->
+          <div class="portfolio-card glass-panel">
+            <div class="portfolio-thumb">
+              <div class="thumb-placeholder bg-cinematic">
+                <i class="fa-solid fa-mountain-sun"></i>
+                <span class="category-tag">Cinematic</span>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <h4>Cinematic Travel Vlog</h4>
+              <p>Smooth speed ramps, sound design and orange-teal color grade.</p>
+              <button class="btn btn-sm btn-outline open-modal-btn" data-title="Cinematic Travel Vlog" data-desc="Color graded with cinematic LUTs and synced with atmospheric audio fx.">
+                <i class="fa-solid fa-play"></i> Watch Sample
+              </button>
+            </div>
+          </div>
+
+          <!-- Portfolio 2 -->
+          <div class="portfolio-card glass-panel">
+            <div class="portfolio-thumb">
+              <div class="thumb-placeholder bg-reels">
+                <i class="fa-solid fa-bolt-lightning"></i>
+                <span class="category-tag">Shorts / Reels</span>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <h4>Viral Reels with Dynamic Captions</h4>
+              <p>Fast pacing, animated pop-ups, sound triggers and zoom cuts.</p>
+              <button class="btn btn-sm btn-outline open-modal-btn" data-title="Viral Reels with Dynamic Captions" data-desc="Optimized for high retention on TikTok, Instagram and YouTube Shorts.">
+                <i class="fa-solid fa-play"></i> Watch Sample
+              </button>
+            </div>
+          </div>
+
+          <!-- Portfolio 3 -->
+          <div class="portfolio-card glass-panel">
+            <div class="portfolio-thumb">
+              <div class="thumb-placeholder bg-youtube">
+                <i class="fa-brands fa-youtube"></i>
+                <span class="category-tag">YouTube Vlog</span>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <h4>Talking-Head & Tech Review</h4>
+              <p>Clean jump-cuts, lower thirds, b-roll placement and background music.</p>
+              <button class="btn btn-sm btn-outline open-modal-btn" data-title="Talking-Head & Tech Review" data-desc="Engaging visuals designed to maintain YouTube audience retention.">
+                <i class="fa-solid fa-play"></i> Watch Sample
+              </button>
+            </div>
+          </div>
+
+          <!-- Portfolio 4 -->
+          <div class="portfolio-card glass-panel">
+            <div class="portfolio-thumb">
+              <div class="thumb-placeholder bg-commercial">
+                <i class="fa-solid fa-bullhorn"></i>
+                <span class="category-tag">Commercial</span>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <h4>Product Promo Video</h4>
+              <p>Commercial advertising grade with slick typography and music sync.</p>
+              <button class="btn btn-sm btn-outline open-modal-btn" data-title="Product Promo Video" data-desc="High-impact commercial reel built for social media advertisements.">
+                <i class="fa-solid fa-play"></i> Watch Sample
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. HOW IT WORKS -->
+    <section class="how-it-works section" id="how-it-works">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-subtitle">Workflow</span>
+          <h2 class="section-title">কীভাবে কাজ করে?</h2>
+          <p class="section-desc">মাত্র ৪টি সহজ ধাপে আপনার ভিডিও এডিটিং সম্পন্ন করুন।</p>
+        </div>
+
+        <div class="steps-grid grid">
+          <div class="step-card glass-panel">
+            <span class="step-number">01</span>
+            <div class="step-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+            <h3>Send Your Video</h3>
+            <p>Google Drive, Dropbox বা যেকোনো ক্লাউড লিংকের মাধ্যমে আপনার র ফুটেজ পাঠান।</p>
+          </div>
+
+          <div class="step-card glass-panel">
+            <span class="step-number">02</span>
+            <div class="step-icon"><i class="fa-solid fa-list-check"></i></div>
+            <h3>Choose Your Package</h3>
+            <p>আপনার চাহিদা অনুযায়ী প্যাকেজ নির্বাচন করুন অথবা কাস্টম রিকোয়ারমেন্ট জানান।</p>
+          </div>
+
+          <div class="step-card glass-panel">
+            <span class="step-number">03</span>
+            <div class="step-icon"><i class="fa-solid fa-sliders"></i></div>
+            <h3>We Edit Your Video</h3>
+            <p>আমরা যত্নসহকারে প্রিমিয়াম স্টাইলে কাটিং, কালার এবং সাউন্ড ডিজাইন সম্পন্ন করব।</p>
+          </div>
+
+          <div class="step-card glass-panel">
+            <span class="step-number">04</span>
+            <div class="step-icon"><i class="fa-solid fa-circle-check"></i></div>
+            <h3>Receive Final Video</h3>
+            <p>সময়মতো আপনার ফাইনাল হাই-কোয়ালিটি ভিডিও ডেলিভারি বুঝে নিন।</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. WHY CHOOSE US -->
+    <section class="why-us section" id="about">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-subtitle">Why VideoBoost BD</span>
+          <h2 class="section-title">কেন আমাদের নির্বাচন করবেন?</h2>
+          <p class="section-desc">ক্রিয়েটর এবং বিজনেসের প্রয়োজন অনুযায়ী নির্ভরযোগ্য সেবা প্রদান করাই আমাদের লক্ষ্য।</p>
+        </div>
+
+        <div class="why-grid grid">
+          <div class="why-card glass-panel">
+            <div class="why-icon"><i class="fa-solid fa-tag"></i></div>
+            <h3>Affordable Pricing</h3>
+            <p>বাজেট-বান্ধব রেটে সর্বোচ্চ মানের এডিটিং সুবিধা।</p>
+          </div>
+
+          <div class="why-card glass-panel">
+            <div class="why-icon"><i class="fa-solid fa-user-tie"></i></div>
+            <h3>Professional Editing</h3>
+            <p>ট্রেন্ডিং স্টাইল ও ইন্ডাস্ট্রি স্ট্যান্ডার্ড অনুযায়ী সূক্ষ্ম এডিটিং।</p>
+          </div>
+
+          <div class="why-card glass-panel">
+            <div class="why-icon"><i class="fa-solid fa-truck-fast"></i></div>
+            <h3>Fast Delivery</h3>
+            <p>কমিটেড টাইমলাইনের মধ্যে দ্রুত এবং সুরক্ষিত ডেলিভারি।</p>
+          </div>
+
+          <div class="why-card glass-panel">
+            <div class="why-icon"><i class="fa-solid fa-gem"></i></div>
+            <h3>High Quality</h3>
+            <p>ক্রিস্টাল ক্লিয়ার অডিও ও হাই-রেজোলিউশন ভিডিও এক্সপোর্ট।</p>
+          </div>
+
+          <div class="why-card glass-panel">
+            <div class="why-icon"><i class="fa-solid fa-handshake"></i></div>
+            <h3>Creator Friendly</h3>
+            <p>ক্রিয়েটরদের ভাবনা বুঝে সে অনুযায়ী ফ্রেন্ডলি সাপোর্ট।</p>
+          </div>
+
+          <div class="why-card glass-panel">
+            <div class="why-icon"><i class="fa-solid fa-arrows-rotate"></i></div>
+            <h3>Revisions Available</h3>
+            <p>আপনার পূর্ণ সন্তুষ্টির জন্য প্রয়োজনীয় রিভিশন সাপোর্ট।</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. TESTIMONIALS (Sample Reviews) -->
+    <section class="testimonials section">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-subtitle">Feedback</span>
+          <h2 class="section-title">ক্লায়েন্টদের প্রতিক্রিয়া</h2>
+          <p class="section-desc"><small>*(নিচের রিভিউগুলো টেমপ্লেট ডেমো হিসেবে প্রদর্শিত — পরবর্তীতে আসল ক্লায়েন্ট রিভিউ দিয়ে প্রতিস্থাপন করা যাবে)*</small></p>
+        </div>
+
+        <div class="testimonials-grid grid">
+          <div class="testimonial-card glass-panel">
+            <div class="testi-header">
+              <div class="avatar-placeholder"><i class="fa-solid fa-user"></i></div>
+              <div>
+                <h4>Sample Creator 1</h4>
+                <span>YouTube Content Creator (Sample)</span>
+              </div>
+            </div>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="quote">"ভিডিও এডিটিং কোয়ালিটি এবং সময়মতো ডেলিভারি দেওয়ার বিষয়টি খুবই ভালো লেগেছে। সাউন্ড ডিজাইন অসাধারণ ছিল।"</p>
+          </div>
+
+          <div class="testimonial-card glass-panel">
+            <div class="testi-header">
+              <div class="avatar-placeholder"><i class="fa-solid fa-user"></i></div>
+              <div>
+                <h4>Sample Creator 2</h4>
+                <span>Reels & TikTok Creator (Sample)</span>
+              </div>
+            </div>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="quote">"রিলসের ক্যাপশন এবং ট্রানজিশন বেশ ডাইনামিক হয়েছে। যোগাযোগ খুব সহজ ও দ্রুত ছিল।"</p>
+          </div>
+
+          <div class="testimonial-card glass-panel">
+            <div class="testi-header">
+              <div class="avatar-placeholder"><i class="fa-solid fa-user"></i></div>
+              <div>
+                <h4>Sample Business</h4>
+                <span>E-commerce Page Owner (Sample)</span>
+              </div>
+            </div>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="quote">"প্রোডাক্ট প্রোমো ভিডিওর কালার গ্রেডিং চমৎকার ছিল। বাজেটের মধ্যে প্রিমিয়াম আউটপুট পেয়েছি।"</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CTA SECTION -->
+    <section class="cta section">
+      <div class="container">
+        <div class="cta-box glass-panel text-center">
+          <h2 class="cta-title">আপনার ভিডিওকে আরও <span class="gradient-text">Professional</span> করুন!</h2>
+          <p class="cta-desc">আজই আপনার ভিডিও পাঠান এবং আপনার প্রয়োজন অনুযায়ী editing package নিন।</p>
+          <div class="cta-actions">
+            <a href="https://wa.me/8801723535637" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+              <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+            </a>
+            <a href="https://t.me/01723535637" target="_blank" rel="noopener noreferrer" class="btn btn-telegram">
+              <i class="fa-brands fa-telegram"></i> Contact on Telegram
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. CONTACT / ORDER FORM -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-subtitle">Get In Touch</span>
+          <h2 class="section-title">অর্ডার বা যোগাযোগ করুন</h2>
+          <p class="section-desc">ফর্মটি পূরণ করে সরাসরি আমাদের WhatsApp-এ মেসেজ পাঠান।</p>
+        </div>
+
+        <div class="contact-container grid">
+          <div class="contact-info glass-panel">
+            <h3>VideoBoost BD</h3>
+            <p class="contact-tagline">Edit • Create • Boost</p>
+            <p class="contact-intro">আপনার যেকোনো প্রোজেক্ট নিয়ে আলোচনা করতে সরাসরি মেসেজ দিন বা কল করুন।</p>
+            
+            <div class="info-list">
+              <a href="https://wa.me/8801723535637" target="_blank" rel="noopener noreferrer" class="info-item">
+                <div class="info-icon whatsapp-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                <div>
+                  <span class="info-label">WhatsApp</span>
+                  <span class="info-val">01723535637</span>
+                </div>
+              </a>
+              <a href="https://t.me/01723535637" target="_blank" rel="noopener noreferrer" class="info-item">
+                <div class="info-icon telegram-icon"><i class="fa-brands fa-telegram"></i></div>
+                <div>
+                  <span class="info-label">Telegram</span>
+                  <span class="info-val">01723535637</span>
+                </div>
+              </a>
+            </div>
+
+            <div class="availability-badge">
+              <span class="pulse-dot"></span> Active & Available for Orders
+            </div>
+          </div>
+
+          <div class="contact-form-wrap glass-panel">
+            <form id="orderForm" class="contact-form">
+              <div class="form-group">
+                <label for="clientName">Your Name / নাম <span class="req">*</span></label>
+                <input type="text" id="clientName" name="clientName" placeholder="যেমন: আব্দুর রহমান" required />
+              </div>
+
+              <div class="form-group">
+                <label for="clientPhone">WhatsApp Number / ফোন নম্বর <span class="req">*</span></label>
+                <input type="tel" id="clientPhone" name="clientPhone" placeholder="যেমন: 017XXXXXXXX" required />
+              </div>
+
+              <div class="form-group">
+                <label for="serviceType">Service / সেবা নির্বাচন করুন <span class="req">*</span></label>
+                <select id="serviceType" name="serviceType" required>
+                  <option value="" disabled selected>একটি সার্ভিস সিলেক্ট করুন</option>
+                  <option value="YouTube Video Editing">YouTube Video Editing</option>
+                  <option value="Shorts / Reels Editing">Shorts / Reels Editing</option>
+                  <option value="Cinematic Editing">Cinematic Editing</option>
+                  <option value="Trending Effects">Trending Effects</option>
+                  <option value="Beat Sync & Transitions">Beat Sync & Transitions</option>
+                  <option value="Color Correction & Grading">Color Correction & Grading</option>
+                  <option value="Caption & Subtitle">Caption & Subtitle</option>
+                  <option value="Sound Effects & Background Music">Sound Effects & Background Music</option>
+                  <option value="Professional Thumbnail Design">Professional Thumbnail Design</option>
+                  <option value="Custom / Other Package">Custom / Other Package</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="videoLength">Video Length / আনুমানিক ভিডিও দৈর্ঘ্য</label>
+                <input type="text" id="videoLength" name="videoLength" placeholder="যেমন: 1-3 মিনিট / 8-10 মিনিট" />
+              </div>
+
+              <div class="form-group">
+                <label for="clientMessage">Message / আপনার প্রয়োজন বিস্তারিত লিখুন</label>
+                <textarea id="clientMessage" name="clientMessage" rows="4" placeholder="আপনার ভিডিওর ধরন, রেফারেন্স লিংক অথবা বিশেষ কোনো নির্দেশনা থাকলে লিখুন..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">
+                <i class="fa-brands fa-whatsapp"></i> Submit Order via WhatsApp
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 11. FOOTER -->
+  <footer class="footer">
+    <div class="container footer-container grid">
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo">
+          <span class="logo-icon"><i class="fa-solid fa-play"></i></span>
+          <span class="logo-text">VideoBoost <span class="accent-text">BD</span></span>
+        </a>
+        <p class="footer-tagline">Edit • Create • Boost</p>
+        <p class="footer-desc">কনটেন্ট ক্রিয়েটর এবং ব্যবসার ভিডিওকে আরও আকর্ষণীয় ও প্রফেশনাল রূপ দিতে আমরা প্রস্তুত।</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact Directly</h4>
+        <p><i class="fa-brands fa-whatsapp"></i> 01723535637</p>
+        <p><i class="fa-brands fa-telegram"></i> 01723535637</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 VideoBoost BD. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sample Video Modal Preview -->
+  <div class="modal" id="videoModal" aria-hidden="true" role="dialog">
+    <div class="modal-overlay" id="modalOverlay"></div>
+    <div class="modal-content glass-panel">
+      <button class="modal-close" id="modalClose" aria-label="Close Preview">&times;</button>
+      <div class="modal-header">
+        <h3 id="modalTitle">Sample Preview</h3>
+      </div>
+      <div class="modal-body">
+        <div class="modal-screen-sim">
+          <i class="fa-solid fa-film modal-film-icon"></i>
+          <p id="modalDesc">Sample Video Demonstration Preview</p>
+          <span class="mockup-tag">Sample Player Demonstration</span>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#contact" class="btn btn-primary btn-sm modal-order-btn" id="modalOrderBtn">Order This Style</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

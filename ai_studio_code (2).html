@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VideoBoost BD | Buy Ready-Made YouTube Videos</title>
+  <meta name="description" content="Buy high-quality, monetization-friendly, ready-made YouTube videos for USA & Bangladesh channels. Instant download & WhatsApp delivery." />
+  
+  <!-- Google Fonts & Font Awesome Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ==================== HEADER & NAVBAR ==================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-container">
+      <a href="#hero" class="brand-logo">
+        <div class="logo-icon"><i class="fa-solid fa-play"></i></div>
+        <div class="logo-text">
+          <span class="brand-name">VideoBoost <span class="accent-text">BD</span></span>
+          <span class="brand-sub">Ready-Made YouTube Videos</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#store" class="nav-link" data-filter="USA">USA Videos</a></li>
+          <li><a href="#store" class="nav-link" data-filter="Bangladesh">Bangladesh Videos</a></li>
+          <li><a href="#special-offer" class="nav-link highlight-link">🔥 10 Video Offer</a></li>
+          <li><a href="#monetization" class="nav-link">Monetization</a></li>
+          <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+          <li><a href="#payment-section" class="nav-link">Payment</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="[TELEGRAM_CHANNEL_LINK]" target="_blank" rel="noopener noreferrer" class="btn btn-telegram-nav">
+          <i class="fa-brands fa-telegram"></i> <span>Telegram</span>
+        </a>
+        <a href="#store" class="btn btn-primary-nav">
+          <i class="fa-solid fa-bag-shopping"></i> <span>Store</span>
+        </a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="hero-section" id="hero">
+    <div class="hero-bg-glow glow-blue"></div>
+    <div class="hero-bg-glow glow-red"></div>
+    <div class="hero-bg-glow glow-gold"></div>
+
+    <div class="container hero-container">
+      <div class="hero-badge">
+        <span class="pulse-dot"></span> Official YouTube Video Marketplace
+      </div>
+
+      <h1 class="hero-headline">
+        BUY READY-MADE <br />
+        <span class="gradient-text">YOUTUBE VIDEOS</span>
+      </h1>
+
+      <p class="hero-subheadline">
+        Premium USA & Bangladesh YouTube Videos — Ready to Publish. High-retention, copyright-checked, and ready for your channel growth.
+      </p>
+
+      <div class="hero-cta-group">
+        <button class="btn btn-usa" onclick="filterAndScroll('USA')">
+          <span class="flag-icon">🇺🇸</span> USA VIDEOS (৳60)
+        </button>
+        <button class="btn btn-bd" onclick="filterAndScroll('Bangladesh')">
+          <span class="flag-icon">🇧🇩</span> BANGLADESH VIDEOS (৳30)
+        </button>
+        <a href="#special-offer" class="btn btn-secondary-glow">
+          <i class="fa-solid fa-fire"></i> 🔥 10 VIDEO OFFER
+        </a>
+      </div>
+
+      <!-- Trust Counters Bar -->
+      <div class="hero-trust-bar">
+        <div class="trust-item">
+          <i class="fa-solid fa-bolt"></i>
+          <div>
+            <strong>100% Ready-Made</strong>
+            <span>Direct to Publish</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <i class="fa-solid fa-shield-halved"></i>
+          <div>
+            <strong>Safe & Checked</strong>
+            <span>Monetization Friendly</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <i class="fa-solid fa-paper-plane"></i>
+          <div>
+            <strong>Instant Delivery</strong>
+            <span>WhatsApp & Telegram</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CATEGORIES SPOTLIGHT ==================== -->
+  <section class="categories-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">CHOOSE YOUR VIDEO MARKETPLACE</h2>
+        <p class="section-subtitle">Select your target audience & niche to browse ready-to-upload YouTube videos</p>
+      </div>
+
+      <div class="category-cards-grid">
+        <!-- USA Category Card -->
+        <div class="category-card usa-card">
+          <div class="card-glass-glow"></div>
+          <div class="category-badge-top usa-badge">
+            <i class="fa-solid fa-crown"></i> USA PREMIUM
+          </div>
+          <div class="card-icon-area">
+            <span class="flag-large">🇺🇸</span>
+          </div>
+          <h3 class="category-title">USA YouTube Videos</h3>
+          <p class="category-desc">
+            Premium USA-focused ready-made YouTube videos with high-tier visuals, English narration scripts, and high CPM engagement targets.
+          </p>
+          <div class="category-price-box">
+            <span class="price-label">Price per video</span>
+            <span class="price-value gold-price" id="heroUsaPrice">৳60</span>
+          </div>
+          <button class="btn btn-card-usa" onclick="filterAndScroll('USA')">
+            <i class="fa-solid fa-cart-shopping"></i> Browse USA Videos
+          </button>
+        </div>
+
+        <!-- BD Category Card -->
+        <div class="category-card bd-card">
+          <div class="card-glass-glow"></div>
+          <div class="category-badge-top bd-badge">
+            <i class="fa-solid fa-tag"></i> BD VALUE
+          </div>
+          <div class="card-icon-area">
+            <span class="flag-large">🇧🇩</span>
+          </div>
+          <h3 class="category-title">Bangladesh YouTube Videos</h3>
+          <p class="category-desc">
+            Bangladeshi ready-made YouTube videos at an ultra-affordable price. Perfect for regional creators and local viral traffic channels.
+          </p>
+          <div class="category-price-box">
+            <span class="price-label">Price per video</span>
+            <span class="price-value blue-price" id="heroBdPrice">৳30</span>
+          </div>
+          <button class="btn btn-card-bd" onclick="filterAndScroll('Bangladesh')">
+            <i class="fa-solid fa-cart-shopping"></i> Browse Bangladesh Videos
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SPECIAL 10-VIDEO OFFER SECTION ==================== -->
+  <section class="offer-section" id="special-offer">
+    <div class="container">
+      <div class="offer-banner-wrapper">
+        <div class="offer-glow"></div>
+        <div class="offer-badge-pill">
+          <i class="fa-solid fa-fire"></i> BULK BUNDLE SAVINGS
+        </div>
+        
+        <h2 class="offer-headline">🔥 BUY 10 VIDEOS — SPECIAL OFFER 🔥</h2>
+        <p class="offer-subheadline">
+          Buy 10 Videos Together &amp; Get a Special Offer for Maximum YouTube Channel Growth
+        </p>
+
+        <div class="offer-cards-grid">
+          <!-- USA 10 Video Deal -->
+          <div class="deal-card usa-deal">
+            <div class="deal-tag">SPECIAL 10-VIDEO DEAL</div>
+            <div class="deal-flag">🇺🇸 USA BUNDLE</div>
+            <h4 class="deal-title">10x USA Premium Videos</h4>
+            <div class="deal-pricing">
+              <span class="deal-currency">৳</span>
+              <span class="deal-amount" id="offerUsaPrice">600</span>
+            </div>
+            <p class="deal-desc">10 complete ready-made USA tier videos ready to dominate high CPM niches.</p>
+            <ul class="deal-perks">
+              <li><i class="fa-solid fa-check"></i> Full 1080p/4K Master Files</li>
+              <li><i class="fa-solid fa-check"></i> Monetization-Friendly Assets</li>
+              <li><i class="fa-solid fa-check"></i> Commercial YouTube Usage</li>
+            </ul>
+            <button class="btn btn-deal-buy" onclick="openBulkOrder('USA', 10)">
+              <i class="fa-solid fa-bag-shopping"></i> Buy 10 USA Videos
+            </button>
+          </div>
+
+          <!-- BD 10 Video Deal -->
+          <div class="deal-card bd-deal">
+            <div class="deal-tag">SPECIAL 10-VIDEO DEAL</div>
+            <div class="deal-flag">🇧🇩 BANGLADESH BUNDLE</div>
+            <h4 class="deal-title">10x BD Value Videos</h4>
+            <div class="deal-pricing">
+              <span class="deal-currency">৳</span>
+              <span class="deal-amount" id="offerBdPrice">300</span>
+            </div>
+            <p class="deal-desc">10 complete ready-made Bengali videos ready to scale local niche channels.</p>
+            <ul class="deal-perks">
+              <li><i class="fa-solid fa-check"></i> 1080p Full HD Render</li>
+              <li><i class="fa-solid fa-check"></i> Ready-to-Upload MP4 Format</li>
+              <li><i class="fa-solid fa-check"></i> Direct Telegram/Drive Delivery</li>
+            </ul>
+            <button class="btn btn-deal-buy" onclick="openBulkOrder('Bangladesh', 10)">
+              <i class="fa-solid fa-bag-shopping"></i> Buy 10 BD Videos
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MONETIZATION SECTION ==================== -->
+  <section class="monetization-section" id="monetization">
+    <div class="container">
+      <div class="monetization-box">
+        <div class="monetization-header">
+          <div class="monetization-icon"><i class="fa-solid fa-chart-line"></i></div>
+          <div>
+            <h2 class="monetization-title">MONETIZATION-FRIENDLY VIDEOS</h2>
+            <p class="monetization-tagline">
+              Ready-made videos prepared with YouTube monetization requirements in mind.
+            </p>
+          </div>
+        </div>
+
+        <div class="monetization-features">
+          <div class="m-feat-card">
+            <i class="fa-solid fa-shield-cat"></i>
+            <h5>Clean Content</h5>
+            <p>Crafted to minimize copyright claims with licensed stock footage and safe audio.</p>
+          </div>
+          <div class="m-feat-card">
+            <i class="fa-solid fa-layer-group"></i>
+            <h5>Original Structuring</h5>
+            <p>Designed with dynamic pacing and retention strategies to satisfy YouTube algorithm requirements.</p>
+          </div>
+          <div class="m-feat-card">
+            <i class="fa-solid fa-certificate"></i>
+            <h5>Full Commercial Rights</h5>
+            <p>You receive full publishing rights to upload and monetize on your YouTube channels.</p>
+          </div>
+        </div>
+
+        <div class="monetization-disclaimer">
+          <i class="fa-solid fa-circle-info"></i>
+          <span>
+            <strong>Professional Policy Notice:</strong> Monetization is subject to YouTube Partner Program approval, copyright compliance, originality/reused-content rules, and YouTube’s current policies. VideoBoost BD does not guarantee automatic channel approval as YouTube policy adherence involves channel-level authority and metadata.
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== VIDEO STORE (MARKETPLACE) ==================== -->
+  <section class="store-section" id="store">
+    <div class="container">
+      <div class="store-header-wrap">
+        <div>
+          <h2 class="section-title">READY-MADE VIDEO STORE</h2>
+          <p class="section-subtitle">Click <strong>Preview</strong> to inspect or <strong>Buy Video Now</strong> to purchase instantly</p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="store-filter-tabs">
+          <button class="filter-tab active" data-category="ALL" onclick="filterProducts('ALL', this)">
+            All Videos (<span id="countAll">0</span>)
+          </button>
+          <button class="filter-tab" data-category="USA" onclick="filterProducts('USA', this)">
+            🇺🇸 USA Videos (<span id="countUsa">0</span>)
+          </button>
+          <button class="filter-tab" data-category="Bangladesh" onclick="filterProducts('Bangladesh', this)">
+            🇧🇩 BD Videos (<span id="countBd">0</span>)
+          </button>
+        </div>
+      </div>
+
+      <!-- Video Grid Container -->
+      <div class="product-grid" id="productGrid">
+        <!-- Injected via script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TELEGRAM COMMUNITY BANNER ==================== -->
+  <section class="telegram-section">
+    <div class="container">
+      <div class="telegram-cta-card">
+        <div class="tg-icon-circle"><i class="fa-brands fa-telegram"></i></div>
+        <div class="tg-text-content">
+          <h3>Join the VideoBoost BD Telegram Channel</h3>
+          <p>Get instant stock updates, daily newly added ready-made YouTube videos, and direct video file delivery.</p>
+        </div>
+        <div class="tg-btn-group">
+          <a href="[TELEGRAM_CHANNEL_LINK]" target="_blank" rel="noopener noreferrer" class="btn btn-telegram-big">
+            <i class="fa-brands fa-telegram"></i> JOIN OUR TELEGRAM CHANNEL
+          </a>
+          <a href="[TELEGRAM_CHANNEL_LINK]" target="_blank" rel="noopener noreferrer" class="btn btn-telegram-sub">
+            <i class="fa-solid fa-cloud-arrow-down"></i> GET VIDEO FROM TELEGRAM
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== WHY BUY FROM US ==================== -->
+  <section class="why-us-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">WHY BUY FROM VIDEOBOOST BD</h2>
+        <p class="section-subtitle">The #1 Dedicated Ready-Made YouTube Video Marketplace in Bangladesh</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feat-icon"><i class="fa-solid fa-circle-check"></i></div>
+          <h4>Ready-Made Videos</h4>
+          <p>Fully produced, rendered, and ready to publish immediately on YouTube.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon"><i class="fa-solid fa-wallet"></i></div>
+          <h4>Affordable Pricing</h4>
+          <p>Flat ৳60 for USA Videos and ৳30 for Bangladesh Videos. No hidden fees.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon"><i class="fa-solid fa-crown"></i></div>
+          <h4>USA Premium Collection</h4>
+          <p>High-demand international themes for high RPM/CPM YouTube audiences.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon"><i class="fa-solid fa-bangladeshi-taka-sign"></i></div>
+          <h4>Bangladesh Collection</h4>
+          <p>Affordable, trending local ready-made videos tailored for BD creators.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon"><i class="fa-solid fa-boxes-stacked"></i></div>
+          <h4>10 Video Special Offer</h4>
+          <p>Bulk discounts to fill your YouTube upload calendar for the entire month.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon"><i class="fa-solid fa-film"></i></div>
+          <h4>High-Quality Videos</h4>
+          <p>Crisp 1080p Full HD &amp; 4K resolutions with clear audio mastered files.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon"><i class="fa-solid fa-file-contract"></i></div>
+          <h4>Clear License Information</h4>
+          <p>Commercial YouTube license provided with every single ready-made purchase.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon"><i class="fa-brands fa-whatsapp"></i></div>
+          <h4>Fast Customer Support</h4>
+          <p>Direct WhatsApp &amp; Telegram support available 7 days a week.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== HOW IT WORKS ==================== -->
+  <section class="how-it-works-section" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">HOW IT WORKS</h2>
+        <p class="section-subtitle">5 simple steps to get your ready-made YouTube videos</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-number">01</div>
+          <h5>Choose Your Video</h5>
+          <p>Browse USA or Bangladesh ready-made videos and check previews.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">02</div>
+          <h5>Select Quantity</h5>
+          <p>Pick a single video or select the 10-video bundle for maximum value.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">03</div>
+          <h5>Place Your Order</h5>
+          <p>Fill out the order form and click Order via WhatsApp.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">04</div>
+          <h5>Complete Payment</h5>
+          <p>Send payment via bKash, Nagad, or Bank and submit the screenshot.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">05</div>
+          <h5>Receive Your Video</h5>
+          <p>Get your Google Drive or Telegram master file link instantly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PAYMENT SECTION ==================== -->
+  <section class="payment-section" id="payment-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">PAYMENT METHODS</h2>
+        <p class="section-subtitle">Send your payment to any of the accounts below to complete your order</p>
+      </div>
+
+      <div class="payment-grid">
+        <!-- bKash -->
+        <div class="payment-card bkash-card">
+          <div class="payment-badge">Send Money / Personal</div>
+          <div class="payment-title"><i class="fa-solid fa-mobile-screen-button"></i> bKash Personal</div>
+          <div class="payment-number" id="bkashNumber">01723535637</div>
+          <button class="btn btn-copy" onclick="copyToClipboard('01723535637', 'bKash Number Copied!')">
+            <i class="fa-regular fa-copy"></i> Copy Number
+          </button>
+        </div>
+
+        <!-- Nagad -->
+        <div class="payment-card nagad-card">
+          <div class="payment-badge">Send Money / Personal</div>
+          <div class="payment-title"><i class="fa-solid fa-mobile-screen-button"></i> Nagad Personal</div>
+          <div class="payment-number" id="nagadNumber">01723535637</div>
+          <button class="btn btn-copy" onclick="copyToClipboard('01723535637', 'Nagad Number Copied!')">
+            <i class="fa-regular fa-copy"></i> Copy Number
+          </button>
+        </div>
+
+        <!-- Bank Account -->
+        <div class="payment-card bank-card">
+          <div class="payment-badge">Direct Bank Transfer</div>
+          <div class="payment-title"><i class="fa-solid fa-building-columns"></i> Bank Transfer</div>
+          <div class="payment-details">
+            <p><strong>Bank:</strong> Islami Bank / City Bank</p>
+            <p><strong>Account:</strong> Contact on WhatsApp for Details</p>
+          </div>
+          <a href="https://wa.me/8801723535637?text=Hello%20VideoBoost%20BD,%20I%20need%20Bank%20Account%20details%20for%20video%20order." target="_blank" rel="noopener noreferrer" class="btn btn-copy">
+            <i class="fa-brands fa-whatsapp"></i> Request Bank Info
+          </a>
+        </div>
+      </div>
+
+      <!-- Post-Payment Action Box -->
+      <div class="post-payment-box">
+        <div class="post-p-text">
+          <h4><i class="fa-solid fa-receipt"></i> Completed Payment? Send Payment Screenshot</h4>
+          <p>Please note: Payments are manually verified by our support agent within 5–15 minutes.</p>
+        </div>
+        <div class="post-p-actions">
+          <a href="https://wa.me/8801723535637?text=Hello%20VideoBoost%20BD,%20I%20have%20sent%20the%20payment.%20Here%20is%20my%20screenshot." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-confirm">
+            <i class="fa-brands fa-whatsapp"></i> Send Screenshot on WhatsApp
+          </a>
+          <a href="[TELEGRAM_CHANNEL_LINK]" target="_blank" rel="noopener noreferrer" class="btn btn-telegram-confirm">
+            <i class="fa-brands fa-telegram"></i> Confirm on Telegram
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT SECTION ==================== -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <h3>Need Help or Custom Bundle?</h3>
+          <p>Contact our support team directly for fast assistance regarding ready-made videos, payments, and bulk channel packs.</p>
+          
+          <div class="contact-methods">
+            <div class="c-item">
+              <i class="fa-brands fa-whatsapp"></i>
+              <div>
+                <span>WhatsApp Order &amp; Support</span>
+                <strong>01723535637</strong>
+              </div>
+            </div>
+            <div class="c-item">
+              <i class="fa-brands fa-telegram"></i>
+              <div>
+                <span>Official Telegram Channel</span>
+                <strong>[TELEGRAM_CHANNEL_LINK]</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-cta">
+          <a href="https://wa.me/8801723535637?text=Hello%20VideoBoost%20BD,%20I%20want%20to%20buy%20ready-made%20YouTube%20videos." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-direct">
+            <i class="fa-brands fa-whatsapp"></i> Message Us on WhatsApp
+          </a>
+          <a href="[TELEGRAM_CHANNEL_LINK]" target="_blank" rel="noopener noreferrer" class="btn btn-telegram-direct">
+            <i class="fa-brands fa-telegram"></i> Join Telegram Channel
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <div class="logo-icon"><i class="fa-solid fa-play"></i></div>
+        <span class="footer-title">VideoBoost <span class="accent-text">BD</span></span>
+        <p class="footer-tagline">“Ready-Made YouTube Videos”</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#store" onclick="filterAndScroll('USA')">USA Videos</a>
+        <a href="#store" onclick="filterAndScroll('Bangladesh')">Bangladesh Videos</a>
+        <a href="#special-offer">Offers</a>
+        <a href="[TELEGRAM_CHANNEL_LINK]" target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-contact-summary">
+        <p><i class="fa-brands fa-whatsapp"></i> WhatsApp: <strong>01723535637</strong></p>
+        <p><i class="fa-brands fa-telegram"></i> Telegram: <strong>[TELEGRAM_CHANNEL_LINK]</strong></p>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 VideoBoost BD. All Rights Reserved. Selling Complete Ready-Made YouTube Videos.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== VIDEO PREVIEW MODAL ==================== -->
+  <div class="modal-overlay" id="previewModal" role="dialog" aria-modal="true">
+    <div class="modal-content preview-modal-content">
+      <button class="modal-close" onclick="closePreviewModal()" aria-label="Close Preview">&times;</button>
+      
+      <div class="preview-player-container">
+        <!-- Protected HTML5 Player preview -->
+        <div class="video-preview-frame">
+          <video id="previewVideoPlayer" controls controlslist="nodownload" oncontextmenu="return false;" poster="">
+            <source id="previewVideoSource" src="" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+          <div class="watermark-overlay">VideoBoost BD Preview</div>
+        </div>
+      </div>
+
+      <div class="preview-details">
+        <div class="preview-header-meta">
+          <span class="badge" id="previewCategoryBadge">USA PREMIUM</span>
+          <span class="preview-price-tag" id="previewPriceTag">৳60</span>
+        </div>
+        <h3 id="previewTitle" class="preview-title">Video Title Placeholder</h3>
+        <p id="previewDesc" class="preview-desc">Video description goes here.</p>
+
+        <div class="preview-specs-grid">
+          <div class="spec-box"><i class="fa-regular fa-clock"></i> <strong>Duration:</strong> <span id="previewDuration">--</span></div>
+          <div class="spec-box"><i class="fa-solid fa-tv"></i> <strong>Quality:</strong> <span id="previewQuality">--</span></div>
+          <div class="spec-box"><i class="fa-solid fa-language"></i> <strong>Language:</strong> <span id="previewLanguage">--</span></div>
+          <div class="spec-box"><i class="fa-solid fa-hard-drive"></i> <strong>File Size:</strong> <span id="previewSize">--</span></div>
+          <div class="spec-box"><i class="fa-solid fa-certificate"></i> <strong>License:</strong> <span id="previewLicense">Commercial</span></div>
+          <div class="spec-box"><i class="fa-solid fa-shield-halved"></i> <strong>Monetization:</strong> <span id="previewMonetization">Friendly</span></div>
+        </div>
+
+        <div class="preview-modal-actions">
+          <button class="btn btn-buy-now-modal" id="previewBuyBtn" onclick="proceedToOrderFromPreview()">
+            <i class="fa-solid fa-bag-shopping"></i> Buy Video Now
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== BUY NOW / CHECKOUT MODAL ==================== -->
+  <div class="modal-overlay" id="checkoutModal" role="dialog" aria-modal="true">
+    <div class="modal-content checkout-modal-content">
+      <button class="modal-close" onclick="closeCheckoutModal()" aria-label="Close Checkout">&times;</button>
+      
+      <div class="checkout-header">
+        <div class="checkout-icon"><i class="fa-solid fa-cart-check"></i></div>
+        <div>
+          <h3>Complete Your Video Order</h3>
+          <p>Fill in the form to generate your direct WhatsApp order.</p>
+        </div>
+      </div>
+
+      <form class="order-form" id="orderForm" onsubmit="handleOrderSubmit(event)">
+        <div class="form-group">
+          <label for="orderName">Customer Name <span class="req">*</span></label>
+          <input type="text" id="orderName" required placeholder="Enter your full name" />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="orderWhatsApp">WhatsApp Number <span class="req">*</span></label>
+            <input type="tel" id="orderWhatsApp" required placeholder="e.g. 017XXXXXXXX" />
+          </div>
+          <div class="form-group">
+            <label for="orderEmail">Email Address (Optional)</label>
+            <input type="email" id="orderEmail" placeholder="To receive Drive link" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="orderCategory">Category</label>
+            <select id="orderCategory" onchange="onCategoryChange()">
+              <option value="USA">🇺🇸 USA Videos (৳60/ea)</option>
+              <option value="Bangladesh">🇧🇩 Bangladesh Videos (৳30/ea)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="orderVideoSelect">Selected Video</label>
+            <select id="orderVideoSelect" onchange="calculateOrderTotal()">
+              <!-- Dynamic list -->
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="orderQuantity">Quantity (Videos)</label>
+            <div class="qty-selector">
+              <button type="button" class="qty-btn" onclick="adjustQty(-1)">-</button>
+              <input type="number" id="orderQuantity" min="1" max="100" value="1" oninput="calculateOrderTotal()" />
+              <button type="button" class="qty-btn" onclick="adjustQty(1)">+</button>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="orderPaymentMethod">Payment Method</label>
+            <select id="orderPaymentMethod">
+              <option value="bKash">bKash (01723535637)</option>
+              <option value="Nagad">Nagad (01723535637)</option>
+              <option value="Bank">Bank Transfer</option>
+              <option value="Other">Other / Request Support</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="orderMessage">Additional Message or Channel Topic</label>
+          <textarea id="orderMessage" rows="2" placeholder="Any specific requirements or download preferences..."></textarea>
+        </div>
+
+        <!-- Dynamic Order Summary Box -->
+        <div class="order-summary-box">
+          <div class="summary-line">
+            <span>Video Price:</span>
+            <span id="summaryUnitPrice">৳60</span>
+          </div>
+          <div class="summary-line">
+            <span>Quantity:</span>
+            <span id="summaryQty">1</span>
+          </div>
+          <div class="summary-line total-line">
+            <span>Total Payable Amount:</span>
+            <span class="total-price" id="summaryTotal">৳60</span>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-order-whatsapp">
+          <i class="fa-brands fa-whatsapp"></i> ORDER VIA WHATSAPP
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-notice" id="toastNotice">
+    <i class="fa-solid fa-circle-check"></i> <span id="toastMsg">Action completed successfully</span>
+  </div>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
